@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered Users</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="list-container">
+        <div class="glass-card" style="max-width: none;">
+            <h1>Registered Users</h1>
+            <p class="subtitle" id="count">Showing 0 users</p>
+            
+            <div id="userGrid" class="user-grid">
+                <!-- Data will be injected here -->
+            </div>
+            
+            <div style="margin-top: 2.5rem; display: flex; justify-content: center; gap: 1rem;">
+                <button class="btn-secondary" style="width: auto; padding: 0.75rem 2rem;" onclick="window.location.href='index.html'">Add New User</button>
+                <button id="clearBtn" class="btn-secondary" style="width: auto; padding: 0.75rem 2rem; color: var(--error); border-color: var(--error);">Clear All</button>
+            </div>
+        </div>
+    </div>
+    <script src="list.js"></script>
+</body>
+</html>
